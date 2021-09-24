@@ -11,7 +11,7 @@ Mediante el uso de una lista doblemente enlazada se crean las casillas para pode
 ![](https://github.com/Ismael473/ProyectoMathSocket/blob/master/Diagrama_de_Clases_Proyecto_MathSocket.png)
 
 # Estructuras utilizadas
-Mediante el uso de la estructura de datos denominada Singleton, se crea el tablero y el sistema de casillas, donde se guardan los datos que se generan en el transcurso del juego. Este tipo de estructura nos permite saber que ya existen datos o que ya hay código corriendo en ese momento y así se puede mantener la información de cada jugador y de sus posiciones así como los retos utilizados.
+Mediante el uso de la estructura de datos denominada "Singleton", se crea el tablero y el sistema de casillas, donde se guardan los datos que se generan en el transcurso del juego. Este tipo de estructura nos permite saber que ya existen datos o que ya hay código corriendo en ese momento y así se puede mantener la información de cada jugador y de sus posiciones así como los retos utilizados.
 
 # Algoritmos utilizados
 

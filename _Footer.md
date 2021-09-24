@@ -13,5 +13,7 @@ Mediante el uso de una lista doblemente enlazada se crean las casillas para pode
 # Estructuras utilizadas
 Mediante el uso de la estructura de datos denominada Singleton, se crea el tablero y el sistema de casillas, donde se guardan los datos que se generan en el transcurso del juego. Este tipo de estructura nos permite saber que ya existen datos o que ya hay código corriendo en ese momento y así se puede mantener la información de cada jugador y de sus posiciones así como los retos utilizados.
 
-#Algoritmos utilizados
+# Algoritmos utilizados
+
+El algoritmo utilizado para saber en qué casilla cayó el usuario es mediante la obtención de datos por parte de una variable llamada posición, presente en jugador, a la cual se le suma el valor obtenido con el lanzamiento del dado, y posteriormente se analiza la casilla que tiene el valor de la posición y se activan las funciones de reto, avance o de trampa.
 

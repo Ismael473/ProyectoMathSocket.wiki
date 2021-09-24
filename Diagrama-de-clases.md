@@ -1,1 +1,0 @@
-![](https://github.com/Ismael473/ProyectoMathSocket/blob/master/Diagrama_de_Clases_Proyecto_MathSocket.png)
